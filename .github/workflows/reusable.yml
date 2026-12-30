@@ -1,0 +1,5 @@
+name: calls-reusable
+on: { workflow_dispatch: {} }
+jobs:
+  b:
+    uses: addisdev/move-probe/.github/workflows/reusable.yml@main

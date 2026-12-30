@@ -1,0 +1,7 @@
+name: calls-action
+on: { workflow_dispatch: {} }
+jobs:
+  a:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: addisdev/move-probe@main
